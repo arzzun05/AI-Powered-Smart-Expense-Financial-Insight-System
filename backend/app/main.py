@@ -10,7 +10,11 @@ from app.routers import (
     analytics,
     forecast,
     anomaly,
-    chatbot
+    chatbot,
+    upload,
+    insights,
+    profile,
+    budget,
 )
 
 Base.metadata.create_all(bind=engine)
@@ -31,6 +35,10 @@ app.include_router(analytics.router)
 app.include_router(forecast.router)
 app.include_router(anomaly.router)
 app.include_router(chatbot.router)
+app.include_router(upload.router)
+app.include_router(insights.router)
+app.include_router(profile.router)
+app.include_router(budget.router)
 
 @app.get("/")
 def root():

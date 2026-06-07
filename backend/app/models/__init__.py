@@ -1,5 +1,6 @@
 from .user import *
 from .expense import *
+from .budget import *
 from .forecast import *
 from .anomaly import *
 from .statement import *
